@@ -286,7 +286,7 @@ jobs:
       # repository, since a tokenless upload is rejected. It never fails the job,
       # so a Codecov outage or a missing token costs the report and not the run.
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7
         with:
           files: ./coverage/lcov.info
           token: ${{ secrets.CODECOV_TOKEN }}
